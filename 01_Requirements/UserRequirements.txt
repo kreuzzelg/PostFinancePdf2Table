@@ -1,0 +1,21 @@
+Erstellen eine Software um aus PDF Kontoauszüge von PostFinance eine Excel Tabelle zu erstellen. 
+
+Das Input sind PDF Dateien unter dem Verzeichnis 10_InputKontoAuszug. Output Excel Tabelle sollte unter 11_OutputTabelle
+
+Achten Sie bitte folgende Regel:
+Die Dateinamen der Kontoauszüge sieht z.B. so aus:
+REP_P_CH3109000000873736691_1108294718_0_2025030103532488.pdf
+
+Der 3te Teil von "_" getrennt ist die IBAN Nummer. Der letzte Teil vor dem ".pdf" ist die Zeitstempel, wann diese Auszug erstellt wurde. Acht darauf, wenn der Zeitstempel mit "202501..." startet, bedeutet der Inhalt ist über das Dez. 2024. Kontoauszug für Dez. 2025 sollte mit Zeitstemple "202601..." starten.
+
+In dem Output Tabelle sollte alle Transaktionen ordentlich nach Datum sortiert aufgelistet werden. Für jeder IBAN soll eine Excel Tabelle erstellt werden, wenn unter dem Inputverzeichnis Kontoauszüge aus verschiedene Konten kommen.
+
+Achten Sie bitte darauf:
+1. Wichtig: Es geht nur darum, die Tabelle aus PDF-Datei ins Excel-Tabelle zu transformieren, keine Kalkulation erlaubt!!!
+2. In PDF gibt es Spalte Text, oft hat der Text mehrere Zeilen, bitte bringen sie zu einer Zeile in der Excel Tabelle. Worin PDF eine leer Zeile gibt, sind erst die Trennung von Zeilen in Excel Tabelle.
+3. In PDF sind Gutschrift und Lastschrift zwei getrennte Spalten.
+4. In einem Tag kann viele Transaktionen geben, sodass sie über mehrere Seiten gehen.
+5. Saldo ist nur am Ende von Tag
+6. Die erste und letzte Zeile der Tabelle in PDF ist Kontostand, deshalb gibt es keine Gutschrift oder Lastschrift. Also keine Transaktion.
+
+
